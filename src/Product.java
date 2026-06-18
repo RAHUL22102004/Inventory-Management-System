@@ -77,8 +77,11 @@ public class Product implements Comparable<Product> {
 
     @Override
     public String toString() {
-        return sku + " | " + name +
-                " | ₹" + price +
-                " | Qty : " + quantity;
+
+        return "SKU : " + sku +
+                " | Name : " + name +
+                " | Category : " + category +
+                " | Price : ₹" + price +
+                " | Quantity : " + quantity;
     }
 }
